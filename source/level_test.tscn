@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://c40pdngowv6d6"]
+
+[ext_resource type="Material" uid="uid://dqujhfxujlkbi" path="res://assets/mat_icon.tres" id="2_bo51g"]
+[ext_resource type="Script" uid="uid://dpyiffuniw8rf" path="res://source/movement.gd" id="2_f4isv"]
+[ext_resource type="Script" uid="uid://0g2e885mag7x" path="res://source/character_traits.gd" id="3_02f8r"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_bo51g"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_f4isv"]
+sky_material = SubResource("ProceduralSkyMaterial_bo51g")
+
+[sub_resource type="Environment" id="Environment_02f8r"]
+background_mode = 2
+sky = SubResource("Sky_f4isv")
+tonemap_mode = 4
+ssao_enabled = true
+sdfgi_enabled = true
+glow_enabled = true
+
+[sub_resource type="Resource" id="Resource_jvq18"]
+script = ExtResource("3_02f8r")
+move_stand = 9.075
+move_jump = 77.685
+metadata/_custom_type_script = "uid://0g2e885mag7x"
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_sukl3"]
+radius = 0.2
+height = 1.8
+
+[node name="Node3D" type="Node3D" unique_id=635137709]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=948684364]
+environment = SubResource("Environment_02f8r")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1668293515]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+directional_shadow_blend_splits = true
+directional_shadow_max_distance = 20.0
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1528560830]
+transform = Transform3D(1, 0, 0, 0, 0.8937921, 0.4484816, 0, -0.4484816, 0.8937921, 0, 1.784244, 2.3626494)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=601279085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+material_override = ExtResource("2_bo51g")
+use_collision = true
+size = Vector3(99, 1, 99)
+
+[node name="Character3D" type="RigidBody3D" parent="." unique_id=1434180907]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6354026, 0)
+script = ExtResource("2_f4isv")
+traits = SubResource("Resource_jvq18")
+metadata/_custom_type_script = "uid://dpyiffuniw8rf"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Character3D" unique_id=1480629996]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+transparency = 0.73
+mesh = SubResource("CapsuleMesh_sukl3")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Character3D/MeshInstance3D" unique_id=2078559956]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6255317, -0.1272968)
+size = Vector3(0.34, 0.085, 0.16)

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b355bv47gw8hv"
+path="res://.godot/imported/pallet-small.obj-a046dcce2f7083d3bc7593e80dd1fe9b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/pallet-small.obj-a046dcce2f7083d3bc7593e80dd1fe9b.mesh"]
+
+source_file="res://addons/kenney/urban_retro_kit/Models/OBJ format/pallet-small.obj"
+dest_files=["res://.godot/imported/pallet-small.obj-a046dcce2f7083d3bc7593e80dd1fe9b.mesh", "res://.godot/imported/pallet-small.obj-a046dcce2f7083d3bc7593e80dd1fe9b.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://nnii3bjg2ny4"
+path="res://.godot/imported/wall-a-column-painted.obj-c75eeca123b8dc637d72fd78cb01dfe4.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall-a-column-painted.obj-c75eeca123b8dc637d72fd78cb01dfe4.mesh"]
+
+source_file="res://addons/kenney/urban_retro_kit/Models/OBJ format/wall-a-column-painted.obj"
+dest_files=["res://.godot/imported/wall-a-column-painted.obj-c75eeca123b8dc637d72fd78cb01dfe4.mesh", "res://.godot/imported/wall-a-column-painted.obj-c75eeca123b8dc637d72fd78cb01dfe4.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
